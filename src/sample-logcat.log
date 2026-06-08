@@ -1,0 +1,36 @@
+06-08 09:00:01.123  1000  1234 I ActivityTaskManager: Displayed com.android.launcher3/.Launcher: +320ms
+06-08 09:00:05.456  1000  1234 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.tencent.mm/.ui.LauncherUI} from uid 10001
+06-08 09:00:06.789  1000  1234 I ActivityTaskManager: Displayed com.tencent.mm/.ui.LauncherUI: +1s200ms
+06-08 09:01:15.111  1000  1234 I ActivityManager: Displayed com.tencent.mm/.plugin.account.ui.LoginUI: +450ms
+06-08 09:02:30.222  1000  1234 I ActivityTaskManager: Displayed com.alibaba.android.rimet/.biz.LaunchHomeActivity: +2s100ms
+06-08 09:03:00.333  1000  1234 I ActivityTaskManager: Displayed com.tencent.mobileqq/.activity.SplashActivity: +890ms
+06-08 09:03:45.444  1000  1234 I ActivityManager: Displayed com.android.settings/.Settings: +380ms
+06-08 09:04:10.555  1000  1234 I ActivityTaskManager: Displayed com.tencent.mm/.ui.LauncherUI: +980ms
+06-08 09:05:00.666  1000  1234 I ActivityTaskManager: Displayed com.ss.android.ugc.aweme/.splash.SplashActivity: +1s500ms
+06-08 09:05:30.777  1000  1234 I ActivityManager: Displayed com.android.chrome/com.google.android.apps.chrome.Main: +750ms
+06-08 09:06:00.888  1000  1234 I ActivityTaskManager: Displayed com.tencent.mm/.ui.LauncherUI: +1s100ms
+06-08 09:06:30.999  1000  1234 I ActivityTaskManager: Displayed com.alibaba.android.rimet/.biz.LaunchHomeActivity: +1s800ms
+06-08 09:07:00.111  1000  1234 I ActivityManager: Displayed com.tencent.mobileqq/.activity.SplashActivity: +920ms
+06-08 09:07:30.222  1000  1234 I ActivityTaskManager: Displayed com.android.settings/.Settings: +350ms
+06-08 09:08:00.333  1000  1234 I ActivityTaskManager: Displayed com.ss.android.ugc.aweme/.splash.SplashActivity: +1s300ms
+06-08 09:08:30.444  1000  1234 I ActivityTaskManager: Displayed com.android.chrome/com.google.android.apps.chrome.Main: +680ms
+06-08 09:09:00.555  1000  1234 I ActivityManager: Displayed com.tencent.mm/.ui.LauncherUI: +1s50ms
+06-08 09:09:30.666  1000  1234 I ActivityTaskManager: Displayed com.xiaomi.market/.ui.MainActivityV2: +1s400ms
+06-08 09:10:00.777  1000  1234 I ActivityTaskManager: Displayed com.eg.android.AlipayGphone/.AlipayLogin: +2s300ms
+06-08 09:10:30.888  1000  1234 I ActivityManager: Displayed com.tencent.mobileqq/.activity.SplashActivity: +850ms
+06-08 09:11:00.999  1000  1234 I ActivityTaskManager: Displayed com.android.launcher3/.Launcher: +280ms
+06-08 09:11:30.111  1000  1234 I ActivityTaskManager: Displayed com.tencent.mm/.ui.LauncherUI: +950ms
+06-08 09:12:00.222  1000  1234 I ActivityManager: Displayed com.alibaba.android.rimet/.biz.LaunchHomeActivity: +2s
+06-08 09:12:30.333  1000  1234 I ActivityTaskManager: Displayed com.ss.android.ugc.aweme/.splash.SplashActivity: +1s600ms
+06-08 09:13:00.444  1000  1234 I ActivityTaskManager: Displayed com.android.settings/.Settings: +400ms
+06-08 09:13:30.555  1000  1234 I ActivityManager: Displayed com.eg.android.AlipayGphone/.AlipayLogin: +2s100ms
+06-08 09:14:00.666  1000  1234 I ActivityTaskManager: Displayed com.android.chrome/com.google.android.apps.chrome.Main: +720ms
+06-08 09:14:30.777  1000  1234 I ActivityTaskManager: Displayed com.tencent.mm/.ui.LauncherUI: +1s80ms
+06-08 09:15:00.888  1000  1234 I ActivityManager: Displayed com.netease.cloudmusic/.activity.LoadingActivity: +1s900ms
+06-08 09:15:30.999  1000  1234 I ActivityTaskManager: Displayed com.xiaomi.market/.ui.MainActivityV2: +1s350ms
+06-08 09:16:00.111  1000  1234 I ActivityTaskManager: Displayed com.tencent.mobileqq/.activity.SplashActivity: +900ms
+06-08 09:16:15.222  1000  1234 D SomeOtherTag: This is a random debug log line
+06-08 09:16:30.333  1000  1234 W WindowManager: Something about window management
+06-08 09:17:00.444  1000  1234 I ActivityTaskManager: Displayed com.android.launcher3/.Launcher: +300ms
+06-08 09:17:30.555  1000  1234 I ActivityManager: Displayed com.netease.cloudmusic/.activity.LoadingActivity: +1s750ms
+06-08 09:18:00.666  1000  1234 I ActivityTaskManager: Displayed com.baidu.searchbox/.MainActivity: +1s200ms
